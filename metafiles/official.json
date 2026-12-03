@@ -1,8 +1,8 @@
 {
   "schema_version":2,
   "source":"official",
-  "snapshot_id":"6e6cd8aa8e155bf1f6e3fecee0e1dd84f26295acc97f40eed67379887c8e9006",
-  "generated_at":"2026-12-01T23:48:49.809047+00:00",
+  "snapshot_id":"60584adfb7fd3e783ee1d9824a18d7b962e26f62bee66650c6de519091b9791c",
+  "generated_at":"2026-12-03T10:18:07.720590+00:00",
   "parser_version":3,
   "url_template":"https://zzz.mihoyo.com/news/{id}",
   "posts":{
@@ -1788,6 +1788,11 @@
     "167550":{"title":"「特别访客」活动说明","published_at":"2026-12-01T16:00:00+08:00","index_signature":"fa8b943cafd7835f1bed7fe79c9cda96360b248228dd2badb5402197c09c6d8d","checked_at":"2026-12-01T23:48:36.372157+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167550/7a66e4ed265babc95a05b700abe827bd_4311309058110010796.jpg"]},
     "167548":{"title":"丽都修葺漫谈Vol.17丨全新玩法与系统优化篇","published_at":"2026-12-01T14:00:00+08:00","index_signature":"b96ee4efe16ee98f9a384b035097fbe5ef44c1c8449c299f43c81614b87553fc","checked_at":"2026-12-01T23:48:36.141051+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167548/50719291b174fddc5d8e488c113ec3ea_5524534710322485180.gif","https://fastcdn.mihoyo.com/content-v2/nap/167548/c14de0a5d8bcb9d30588cd89bc58a3bf_4278576456700873754.gif","https://fastcdn.mihoyo.com/content-v2/nap/167548/721e76051ccf9de7c2b953c0ae59bc2b_3295794536330305964.gif"]},
     "167546":{"title":"新歌活动丨《绝区零》音乐平台活动现已开启","published_at":"2026-12-01T12:45:00+08:00","index_signature":"ba65e276886ec2c53c54b658b1aa7f571b07298b39f29551ccddaaad2e1b77ce","checked_at":"2026-12-01T23:48:36.293980+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167546/46eff1dc79161bf75849d9551b28ace6_1202077674109488861.jpg"]},
-    "167545":{"title":"《绝区零》2026年12月月历壁纸","published_at":"2026-12-01T11:30:00+08:00","index_signature":"d532cf1dee4b2ddefe58e1404843fb462461a3175933d208ec8680a179f1fc48","checked_at":"2026-12-01T23:48:36.421624+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167545/288c4f130ca335db397151daeb3903dc_4470864299714649934.png","https://fastcdn.mihoyo.com/content-v2/nap/167545/df7f672fd7a6bd56d6a72e375ef275d0_5806530274505537295.png"],"minas_links":[{"url":"https://minas.mihoyo.com/d/a80b8e3e98e8468286aa/","password":"zzz2026bz"}]}
+    "167545":{"title":"《绝区零》2026年12月月历壁纸","published_at":"2026-12-01T11:30:00+08:00","index_signature":"d532cf1dee4b2ddefe58e1404843fb462461a3175933d208ec8680a179f1fc48","checked_at":"2026-12-01T23:48:36.421624+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167545/288c4f130ca335db397151daeb3903dc_4470864299714649934.png","https://fastcdn.mihoyo.com/content-v2/nap/167545/df7f672fd7a6bd56d6a72e375ef275d0_5806530274505537295.png"],"minas_links":[{"url":"https://minas.mihoyo.com/d/a80b8e3e98e8468286aa/","password":"zzz2026bz"}]},
+    "167622":{"title":"生日快乐仪玄丨师门同庆","published_at":"2026-12-03T12:15:00+08:00","index_signature":"03ed0b1e1aa526c62ba062b090bb75b40c8e593ea07e3a17e6e0d22cdef30a2a","checked_at":"2026-12-03T10:17:54.921883+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167622/6523fd0a9d37147de0c8e47ed3bd48ee_7167095699646077303.jpg"]},
+    "167596":{"title":"邦布们的说明书丨梦游布","published_at":"2026-12-02T12:30:00+08:00","index_signature":"60bd2d54ea9beb124cf6dccd40951962569f29ed5aef54c0044e720fb4ab32d1","checked_at":"2026-12-03T10:17:55.095696+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167596/6fa182d2389325cae405f93e3ca53b47_882275760241663961.png"]},
+    "167578":{"title":"邦布们的说明书丨「帕姆」","published_at":"2026-12-02T12:00:00+08:00","index_signature":"5ab6a6794f034321a278582f89d86e26193fd33e764f737d6c07914398961700","checked_at":"2026-12-03T10:17:55.370945+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167578/73740187b0320424c0a1974b8b908277_834902667990534701.jpg"]},
+    "167574":{"title":"「回归丽都 梦现新生」网页活动","published_at":"2026-12-02T11:45:00+08:00","index_signature":"ecd89b416c5e4896d0fe2408e5d10ea58ce6164c2419d3ec1bce31c732e188a8","checked_at":"2026-12-03T10:17:55.212470+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167574/dc1f00865332ad13c9f591feeedc67a4_7039126213956174438.png"]},
+    "167570":{"title":"长日终尽丨3.4版本内容一览（上期）","published_at":"2026-12-02T11:00:00+08:00","index_signature":"b411a605f5b9dfcbfb0f22b5f20e5b7ca1e88845c36ccdcbaa96a2d643f207a9","checked_at":"2026-12-03T10:17:55.455892+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167570/1d94768156b200fe71178d274c57f98a_5958937453530207841.jpg"]}
   }
 }
