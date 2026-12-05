@@ -1,8 +1,8 @@
 {
   "schema_version":2,
   "source":"official",
-  "snapshot_id":"34ec9276bf36e27939a5af88b243b73345b1d8f92a3f0b14c2503aeb0288ffd1",
-  "generated_at":"2026-12-04T17:02:53.778293+00:00",
+  "snapshot_id":"f924321b6b421788fba30f53f33820171d7d786ab0db515a0de30bf082070bfd",
+  "generated_at":"2026-12-05T17:15:44.503283+00:00",
   "parser_version":3,
   "url_template":"https://zzz.mihoyo.com/news/{id}",
   "posts":{
@@ -1796,6 +1796,7 @@
     "167570":{"title":"长日终尽丨3.4版本内容一览（上期）","published_at":"2026-12-02T11:00:00+08:00","index_signature":"b411a605f5b9dfcbfb0f22b5f20e5b7ca1e88845c36ccdcbaa96a2d643f207a9","checked_at":"2026-12-03T10:17:55.455892+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167570/1d94768156b200fe71178d274c57f98a_5958937453530207841.jpg"]},
     "167639":{"title":"《绝区零》3.4版本角色头像","published_at":"2026-12-04T12:30:00+08:00","index_signature":"53a2c84b01bbce24ffd10be4e7499b45eca16608ea4118b8285ddf1d47264b48","checked_at":"2026-12-04T17:02:17.053377+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167639/c2f0f1587acde5ee36913e06edde3a2f_3871204608399205354.jpg"],"minas_links":[{"url":"https://minas.mihoyo.com/d/2d27e4b963124f6f9e50/","password":"zzzjs2026"}]},
     "167637":{"title":"3.4版本「迷宫诡域」玩法更新介绍（下篇）","published_at":"2026-12-04T12:00:00+08:00","index_signature":"7da433c85426f87a51431adf28650e53258edc631ce5c9c01d62abda6c6795c8","checked_at":"2026-12-04T17:02:17.388510+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167637/f645313df01e2fb7bc84c8f8fd952c75_8133255420600517003.png","https://fastcdn.mihoyo.com/content-v2/nap/167637/7f9614bd84d1f245e79e7704551cba41_5405799802105910506.png","https://fastcdn.mihoyo.com/content-v2/nap/167637/421995bf1fef46bb42d9ca961c75b405_1869180138221113869.png","https://fastcdn.mihoyo.com/content-v2/nap/167637/8461c6aab506756f765f448b24f6877d_7968955376126465161.png","https://fastcdn.mihoyo.com/content-v2/nap/167637/6e821d66134a1df6f6a80c874af9a2fe_4867694052353776039.png"]},
-    "167626":{"title":"3.4版本「迷宫诡域」玩法更新介绍（上篇）","published_at":"2026-12-03T18:30:00+08:00","index_signature":"c920710f82c8e4a03df7ccd0ce1c57e7e8aabf87dd55e7586808c7335a14e814","checked_at":"2026-12-04T17:02:16.595542+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167626/e75381c540635c81d8996281edb2c4e2_8593725320665648182.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/062a88c2e0119e42ef0991552ed33cd2_4621306055382025000.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/5f53b00a58466d5accd9b20623ecd068_3109639539377705753.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/60f916dcbd27e33eba44df92b821f9f3_7823302414341567053.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/95078f361c838281be563880463e42ec_5349935564611871630.png"]}
+    "167626":{"title":"3.4版本「迷宫诡域」玩法更新介绍（上篇）","published_at":"2026-12-03T18:30:00+08:00","index_signature":"c920710f82c8e4a03df7ccd0ce1c57e7e8aabf87dd55e7586808c7335a14e814","checked_at":"2026-12-04T17:02:16.595542+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167626/e75381c540635c81d8996281edb2c4e2_8593725320665648182.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/062a88c2e0119e42ef0991552ed33cd2_4621306055382025000.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/5f53b00a58466d5accd9b20623ecd068_3109639539377705753.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/60f916dcbd27e33eba44df92b821f9f3_7823302414341567053.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/95078f361c838281be563880463e42ec_5349935564611871630.png"]},
+    "167659":{"title":"《绝区零》挽昼高光展示 | 以『挽昼』之名","published_at":"2026-12-05T12:00:00+08:00","index_signature":"d0c1ae4be376eaea29d9edbc56e902b04f7adf792d0291a855b5562b2424ed8f","checked_at":"2026-12-05T17:15:34.837278+00:00","source_kind":"video","videos":[{"id":"0","url":"https://fastcdn.mihoyo.com/content-v2/nap/167659/46aca5cd327adca41c09f0f2b9a956ab_4001069400905473856.mp4"}]}
   }
 }
