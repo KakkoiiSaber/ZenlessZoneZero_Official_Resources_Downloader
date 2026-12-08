@@ -1,8 +1,8 @@
 {
   "schema_version":2,
   "source":"official",
-  "snapshot_id":"f7890cc422ed4f2a104679c0f4f8c3bc47b2e0539d4e9e0126acd34a4d321554",
-  "generated_at":"2026-12-07T21:56:47.332280+00:00",
+  "snapshot_id":"72c5e813ae0750ef34431cc0ebd54789a2cf5c4f7b81808edc719e3a25104769",
+  "generated_at":"2026-12-08T20:30:55.879635+00:00",
   "parser_version":3,
   "url_template":"https://zzz.mihoyo.com/news/{id}",
   "posts":{
@@ -1799,6 +1799,7 @@
     "167626":{"title":"3.4版本「迷宫诡域」玩法更新介绍（上篇）","published_at":"2026-12-03T18:30:00+08:00","index_signature":"c920710f82c8e4a03df7ccd0ce1c57e7e8aabf87dd55e7586808c7335a14e814","checked_at":"2026-12-04T17:02:16.595542+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167626/e75381c540635c81d8996281edb2c4e2_8593725320665648182.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/062a88c2e0119e42ef0991552ed33cd2_4621306055382025000.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/5f53b00a58466d5accd9b20623ecd068_3109639539377705753.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/60f916dcbd27e33eba44df92b821f9f3_7823302414341567053.png","https://fastcdn.mihoyo.com/content-v2/nap/167626/95078f361c838281be563880463e42ec_5349935564611871630.png"]},
     "167659":{"title":"《绝区零》挽昼高光展示 | 以『挽昼』之名","published_at":"2026-12-05T12:00:00+08:00","index_signature":"d0c1ae4be376eaea29d9edbc56e902b04f7adf792d0291a855b5562b2424ed8f","checked_at":"2026-12-05T17:15:34.837278+00:00","source_kind":"video","videos":[{"id":"0","url":"https://fastcdn.mihoyo.com/content-v2/nap/167659/46aca5cd327adca41c09f0f2b9a956ab_4001069400905473856.mp4"}]},
     "167665":{"title":"Fairy独家情报丨「带来太阳的人」","published_at":"2026-12-06T12:00:00+08:00","index_signature":"3eda5ad76eddb59a568d47fbd4f1c5cbace7b9a67a5ef1e22cc7d5245b3dac93","checked_at":"2026-12-06T17:12:13.372834+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167665/a5a16e13b696ad631e9b84507aaf71ef_2644241756843093551.png","https://fastcdn.mihoyo.com/content-v2/nap/167665/a54ddfaa6b5751c8ab1533181e04653f_1055275377666995655.png","https://fastcdn.mihoyo.com/content-v2/nap/167665/f07110798b0a08dac08adf19ae25734e_3553695138170562160.png","https://fastcdn.mihoyo.com/content-v2/nap/167665/9c369671100096313abec94800d7de91_5465260884577083245.png"]},
-    "167673":{"title":"「畅所欲言茶话会!」活动说明","published_at":"2026-12-07T12:00:00+08:00","index_signature":"9e2a46705f2b31b275385c5c2c2a84e629ba8d6701fecd6cf477ec5dd9897a58","checked_at":"2026-12-07T21:55:38.272208+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167673/1b1060b7fd156db431da8d8c2a302e7a_8619691602135452042.jpg"]}
+    "167673":{"title":"「畅所欲言茶话会!」活动说明","published_at":"2026-12-07T12:00:00+08:00","index_signature":"9e2a46705f2b31b275385c5c2c2a84e629ba8d6701fecd6cf477ec5dd9897a58","checked_at":"2026-12-07T21:55:38.272208+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167673/1b1060b7fd156db431da8d8c2a302e7a_8619691602135452042.jpg"]},
+    "168242":{"title":"决战时刻 | 昼火不熄","published_at":"2026-12-08T12:00:00+08:00","index_signature":"e4fc669d821f583c36c69195a6046422fb3ad65b4412c9a7fb576ff88b1669cd","checked_at":"2026-12-08T20:29:47.346023+00:00","source_kind":"video","videos":[{"id":"0","url":"https://fastcdn.mihoyo.com/content-v2/nap/168242/a98d05cb781fbe3ba2173e3795c3c7a7_8788545755423808787.mp4"}]}
   }
 }
