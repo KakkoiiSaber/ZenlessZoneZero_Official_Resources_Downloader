@@ -1,8 +1,8 @@
 {
   "schema_version":2,
   "source":"official",
-  "snapshot_id":"56be8e20dda07d938db120b7a508512222d833674b2e1717df0cdb50cf874b55",
-  "generated_at":"2026-12-09T23:30:04.490018+00:00",
+  "snapshot_id":"ab3b31247a9a905f61040c3e1c98c974d182f46ee5523f396e40ed8c9804b919",
+  "generated_at":"2026-12-11T01:37:14.691505+00:00",
   "parser_version":3,
   "url_template":"https://zzz.mihoyo.com/news/{id}",
   "posts":{
