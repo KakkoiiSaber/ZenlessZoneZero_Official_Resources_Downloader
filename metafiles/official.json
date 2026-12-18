@@ -1,8 +1,8 @@
 {
   "schema_version":2,
   "source":"official",
-  "snapshot_id":"d1bfef7dca687a590bf0c1a8be01c6ed20a1f7219637a13bfe310c3254cc8926",
-  "generated_at":"2026-12-17T15:07:28.984087+00:00",
+  "snapshot_id":"f173d45f07a341ba041548d101133115896297a8c610ba88f179dba10d869f71",
+  "generated_at":"2026-12-18T15:03:45.423525+00:00",
   "parser_version":3,
   "url_template":"https://zzz.mihoyo.com/news/{id}",
   "posts":{
@@ -1802,6 +1802,7 @@
     "167673":{"title":"「畅所欲言茶话会!」活动说明","published_at":"2026-12-07T12:00:00+08:00","index_signature":"9e2a46705f2b31b275385c5c2c2a84e629ba8d6701fecd6cf477ec5dd9897a58","checked_at":"2026-12-07T21:55:38.272208+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/167673/1b1060b7fd156db431da8d8c2a302e7a_8619691602135452042.jpg"]},
     "168242":{"title":"决战时刻 | 昼火不熄","published_at":"2026-12-08T12:00:00+08:00","index_signature":"e4fc669d821f583c36c69195a6046422fb3ad65b4412c9a7fb576ff88b1669cd","checked_at":"2026-12-08T20:29:47.346023+00:00","source_kind":"video","videos":[{"id":"0","url":"https://fastcdn.mihoyo.com/content-v2/nap/168242/a98d05cb781fbe3ba2173e3795c3c7a7_8788545755423808787.mp4"}]},
     "168305":{"title":"「先遣赏金-区域巡防」活动说明","published_at":"2026-12-11T12:00:00+08:00","index_signature":"41ed3a573feecddbc38a854d432eddda238e0be18143bae0365af0e773a2a3f4","checked_at":"2026-12-12T01:33:48.386294+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168305/1a4621d1be64107689bb8798d33afcf7_4129641637774923070.jpg"]},
-    "168330":{"title":"「心意不可思议！」活动说明","published_at":"2026-12-14T12:00:00+08:00","index_signature":"e9dd5d0a59d73810b219c35b5daa4941e75333bda19d607d17c34237813f6527","checked_at":"2026-12-15T05:14:23.679267+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168330/8cc740ba2aca169b6dcaa32d8de38e51_5923823006230290150.jpg"]}
+    "168330":{"title":"「心意不可思议！」活动说明","published_at":"2026-12-14T12:00:00+08:00","index_signature":"e9dd5d0a59d73810b219c35b5daa4941e75333bda19d607d17c34237813f6527","checked_at":"2026-12-15T05:14:23.679267+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168330/8cc740ba2aca169b6dcaa32d8de38e51_5923823006230290150.jpg"]},
+    "168357":{"title":"《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台","published_at":"2026-12-15T12:30:00+08:00","index_signature":"4b259e0a5a5efe883c8e3c06ec676aa2ede618c7862d76e71433dfc73f78ca47","checked_at":"2026-12-18T15:03:33.788686+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168357/c637c0078c0b737340fcf4d21b6ae946_5665052594921474966.jpg"]}
   }
 }
