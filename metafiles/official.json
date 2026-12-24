@@ -1,8 +1,8 @@
 {
   "schema_version":2,
   "source":"official",
-  "snapshot_id":"feb487a71e4076235201f1770ad1c886bd59846fe64af0d567ab6f09fd83a9ab",
-  "generated_at":"2026-12-23T15:49:49.831444+00:00",
+  "snapshot_id":"faec85a5bd82a1155936c9bedb82b6ed02eda3cc86ec0faf6fc9643bce8518f1",
+  "generated_at":"2026-12-24T15:44:04.161669+00:00",
   "parser_version":3,
   "url_template":"https://zzz.mihoyo.com/news/{id}",
   "posts":{
@@ -1809,6 +1809,7 @@
     "168436":{"title":"「星途赴约」活动说明","published_at":"2026-12-21T12:15:00+08:00","index_signature":"7e021750ab70504110e7999b8eb6496590d9b06c8b0117942d7c4beb8a88942e","checked_at":"2026-12-21T17:56:53.378902+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168436/d75abf27f4b99e0329430470ea3b916e_1022321446521222972.jpg"]},
     "168434":{"title":"「『嗯呢』从天降」活动说明","published_at":"2026-12-21T12:00:00+08:00","index_signature":"f8f6ff184e1e0c85cc479b0a4e74f2dea7661ac226d9136d5fc1800a290f73f3","checked_at":"2026-12-21T17:56:53.468204+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168434/adda250daf05820f3ac14521d16d0f0a_7349945797293598934.png"]},
     "168472":{"title":"生日快乐普罗米娅丨非你莫属","published_at":"2026-12-23T12:15:00+08:00","index_signature":"25d14092996a66a70f6e617aa2da38dec690441e65aaf83532e551ae2cf3873c","checked_at":"2026-12-23T15:49:40.822365+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168472/3aebbaba5fca7f87061182b745e9d987_7792140375001196452.jpg"]},
-    "168471":{"title":"生日快乐本丨计时已到","published_at":"2026-12-23T12:00:00+08:00","index_signature":"85c161ce76aa9558f6e91c9770689f350f19ea0c1c1ccb244fd881a58d0428e2","checked_at":"2026-12-23T15:49:42.164274+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168471/b46aaccd719a434c86931da894e16bd2_1543483390252061430.jpg"]}
+    "168471":{"title":"生日快乐本丨计时已到","published_at":"2026-12-23T12:00:00+08:00","index_signature":"85c161ce76aa9558f6e91c9770689f350f19ea0c1c1ccb244fd881a58d0428e2","checked_at":"2026-12-23T15:49:42.164274+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168471/b46aaccd719a434c86931da894e16bd2_1543483390252061430.jpg"]},
+    "168486":{"title":"岁末将至丨聚光灯外","published_at":"2026-12-24T18:00:00+08:00","index_signature":"9ca3b1f3ca05985c8dcc3508cb02865276dffdddb33175ae6bd5909a4cd2f6f4","checked_at":"2026-12-24T15:43:53.606322+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168486/87a94b90b34f1f8495fe1ca7c409e844_7466041169378197789.jpg"]}
   }
 }
