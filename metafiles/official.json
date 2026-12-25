@@ -1,8 +1,8 @@
 {
   "schema_version":2,
   "source":"official",
-  "snapshot_id":"faec85a5bd82a1155936c9bedb82b6ed02eda3cc86ec0faf6fc9643bce8518f1",
-  "generated_at":"2026-12-24T15:44:04.161669+00:00",
+  "snapshot_id":"4c14388c06979a15d8b8c27126bcc6304b9efeeaf91b6e6fe8dbc013551f736c",
+  "generated_at":"2026-12-25T15:45:44.503804+00:00",
   "parser_version":3,
   "url_template":"https://zzz.mihoyo.com/news/{id}",
   "posts":{
@@ -1810,6 +1810,7 @@
     "168434":{"title":"「『嗯呢』从天降」活动说明","published_at":"2026-12-21T12:00:00+08:00","index_signature":"f8f6ff184e1e0c85cc479b0a4e74f2dea7661ac226d9136d5fc1800a290f73f3","checked_at":"2026-12-21T17:56:53.468204+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168434/adda250daf05820f3ac14521d16d0f0a_7349945797293598934.png"]},
     "168472":{"title":"生日快乐普罗米娅丨非你莫属","published_at":"2026-12-23T12:15:00+08:00","index_signature":"25d14092996a66a70f6e617aa2da38dec690441e65aaf83532e551ae2cf3873c","checked_at":"2026-12-23T15:49:40.822365+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168472/3aebbaba5fca7f87061182b745e9d987_7792140375001196452.jpg"]},
     "168471":{"title":"生日快乐本丨计时已到","published_at":"2026-12-23T12:00:00+08:00","index_signature":"85c161ce76aa9558f6e91c9770689f350f19ea0c1c1ccb244fd881a58d0428e2","checked_at":"2026-12-23T15:49:42.164274+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168471/b46aaccd719a434c86931da894e16bd2_1543483390252061430.jpg"]},
-    "168486":{"title":"岁末将至丨聚光灯外","published_at":"2026-12-24T18:00:00+08:00","index_signature":"9ca3b1f3ca05985c8dcc3508cb02865276dffdddb33175ae6bd5909a4cd2f6f4","checked_at":"2026-12-24T15:43:53.606322+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168486/87a94b90b34f1f8495fe1ca7c409e844_7466041169378197789.jpg"]}
+    "168486":{"title":"岁末将至丨聚光灯外","published_at":"2026-12-24T18:00:00+08:00","index_signature":"9ca3b1f3ca05985c8dcc3508cb02865276dffdddb33175ae6bd5909a4cd2f6f4","checked_at":"2026-12-24T15:43:53.606322+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168486/87a94b90b34f1f8495fe1ca7c409e844_7466041169378197789.jpg"]},
+    "168488":{"title":"《绝区零》3.5版本「在我们的时代里」前瞻特别节目预告","published_at":"2026-12-25T12:00:00+08:00","index_signature":"a9b4efc27138460139f2585cb41ce85bd2a0cd7a47784c6ef9a48f368835b482","checked_at":"2026-12-25T15:45:33.973035+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168488/9513a8b4bc76726e273537e474c8ee20_4306574355038867.jpg"]}
   }
 }
