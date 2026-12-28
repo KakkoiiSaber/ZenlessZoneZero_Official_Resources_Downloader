@@ -1,8 +1,8 @@
 {
   "schema_version":2,
   "source":"official",
-  "snapshot_id":"ccdb8fa75a1da38a77c92cd66095bf5da154efc5a1645f254d2725cb3b0269a7",
-  "generated_at":"2026-12-27T15:23:59.047275+00:00",
+  "snapshot_id":"77e98f9245580adefc0533f486947bb296ede2f13024b68d39c1be8daa9bc71a",
+  "generated_at":"2026-12-28T19:06:00.826184+00:00",
   "parser_version":3,
   "url_template":"https://zzz.mihoyo.com/news/{id}",
   "posts":{
@@ -1815,6 +1815,8 @@
     "168502":{"title":"代理人未归档影像丨卡芙卡篇","published_at":"2026-12-26T12:30:00+08:00","index_signature":"f152262140d872ca7d2d746da08a1ab3dd2c5fb481bef43809ea5b354886ed03","checked_at":"2026-12-26T14:55:43.192801+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168502/ee98c53fa4b282143d26409b2af96e9b_8080394507607819186.jpg","https://fastcdn.mihoyo.com/content-v2/nap/168502/702df4c9202bbdcfdc5615ca99b0a27b_3575722927670396688.gif","https://fastcdn.mihoyo.com/content-v2/nap/168502/22a5aa13e50d451a1507fb9300f8f604_2763204451458596854.gif"]},
     "168501":{"title":"养成指南上新丨卡芙卡养成材料预告","published_at":"2026-12-26T10:00:00+08:00","index_signature":"4d513ab7fcb85f98c2fea1027958d2ec4ad35a3e2655fdb3f8690d72ddd72096","checked_at":"2026-12-26T14:55:43.115874+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168501/fd060b3b158c8e10fa95cc27eec9f1f8_458888064565242984.jpg"]},
     "168509":{"title":"《丽都导览·Vlog版》","published_at":"2026-12-26T12:00:00+08:00","index_signature":"69231d9519c5eb110ee79082b4cc3c3900dc81891a276ad27ae57153e06830d9","checked_at":"2026-12-26T14:55:43.194566+00:00","source_kind":"video","videos":[{"id":"0","url":"https://fastcdn.mihoyo.com/content-v2/nap/168509/0c941b5aec953ce5bdad659fd4176491_402260201840671773.mp4"}]},
-    "168511":{"title":"生日快乐莱特丨比力，干杯！","published_at":"2026-12-27T12:15:00+08:00","index_signature":"aae8a2ce3151d571e69ca8a0fb56034f87a5e8a70daee8fb73fcb5b25c0ec425","checked_at":"2026-12-27T15:23:35.624817+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168511/d02b1c4c476f583251219ffc13dd55dd_1832774711994183078.png"]}
+    "168511":{"title":"生日快乐莱特丨比力，干杯！","published_at":"2026-12-27T12:15:00+08:00","index_signature":"aae8a2ce3151d571e69ca8a0fb56034f87a5e8a70daee8fb73fcb5b25c0ec425","checked_at":"2026-12-27T15:23:35.624817+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168511/d02b1c4c476f583251219ffc13dd55dd_1832774711994183078.png"]},
+    "168512":{"title":"代理人机制介绍丨卡芙卡篇","published_at":"2026-12-28T12:30:00+08:00","index_signature":"d2a0b89a24916a555c352f2b05ef633e0958604979bf82a71f45079dd52cca2b","checked_at":"2026-12-28T19:05:39.451221+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168512/aedf030a784478681d4e254b36efc845_1927995299250905881.jpg","https://fastcdn.mihoyo.com/content-v2/nap/168512/eb6bf1824b11ae9c6587548ca5c4bcd7_508721898859530873.jpg","https://fastcdn.mihoyo.com/content-v2/nap/168512/52ce678314e9fec6ce5d6822a5b463d4_2292903844847435059.gif","https://fastcdn.mihoyo.com/content-v2/nap/168512/834e94dde929e9df4c3438fa80834a88_6789664903738218987.gif","https://fastcdn.mihoyo.com/content-v2/nap/168512/91e6f036e18b52bebe69dcaa0ce92970_4537023087626678788.gif","https://fastcdn.mihoyo.com/content-v2/nap/168512/f56d48ef5847b96080fef15657bc8e77_2322444187567616696.gif","https://fastcdn.mihoyo.com/content-v2/nap/168512/461edc07be7d9376e39a89be219ff19b_1787974452720856430.gif"]},
+    "168517":{"title":"《绝区零》卡芙卡角色展示 | 蛛丝码迹","published_at":"2026-12-28T12:00:00+08:00","index_signature":"5d493599fd4328fd219a7e1faaabd447b19d7268016a39196d2745cd82d3d23d","checked_at":"2026-12-28T19:05:39.670804+00:00","source_kind":"video","videos":[{"id":"0","url":"https://fastcdn.mihoyo.com/content-v2/nap/168517/c31aed81d4a290df6c7a04ca6664c9b9_5881436855444054794.mp4"}]}
   }
 }
