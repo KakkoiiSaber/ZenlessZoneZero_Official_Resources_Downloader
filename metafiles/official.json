@@ -1,8 +1,8 @@
 {
   "schema_version":2,
   "source":"official",
-  "snapshot_id":"1a57cbfc8397af4d5f96baf3b608f0d9515de57729bf5716e78f05f76830d068",
-  "generated_at":"2026-12-30T16:10:08.845471+00:00",
+  "snapshot_id":"1b134922be20c26308d47b66a155126b4fa2f261e54d028fb02c9b416808ded7",
+  "generated_at":"2026-12-31T16:27:22.222005+00:00",
   "parser_version":3,
   "url_template":"https://zzz.mihoyo.com/news/{id}",
   "posts":{
@@ -1828,6 +1828,9 @@
     "168553":{"title":"3.4版本限时频段（下期）","published_at":"2026-12-30T12:00:00+08:00","index_signature":"b06c44ace42298fe7dea7434ac25fec56b0e40a98c1a02e2a97914e1c535a7b7","checked_at":"2026-12-30T16:09:58.669141+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168553/75fe3429221eaea0b465ad2f84ec447d_4494027087158675948.jpg"]},
     "168552":{"title":"「满格音浪大作战」活动说明","published_at":"2026-12-21T12:30:00+08:00","index_signature":"d57fa139336eaf263cad76bce9c3aefc2c7f892a2ec0a2f02723cd341775fd61","checked_at":"2026-12-30T16:09:56.750848+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168437/2c12a0143e8f08044c936f3a41b39a1e_6380281175851473318.jpg"]},
     "168568":{"title":"《绝区零》世界观PV | 旧都重建计划","published_at":"2026-12-30T20:35:00+08:00","index_signature":"64e2321b8f424adfef24197a9b53b792ac1fd5d4e7a1f7648796c52f62245cce","checked_at":"2026-12-30T16:09:57.027219+00:00","source_kind":"video","videos":[{"id":"0","url":"https://fastcdn.mihoyo.com/content-v2/nap/168568/cb33a637444f9955acbbb7d674ab2579_7104578186894357384.mp4"}]},
-    "168572":{"title":"《绝区零》3.5版本PV | 在我们的时代里","published_at":"2026-12-30T20:25:00+08:00","index_signature":"76ae9be556734561d89b6715a88211a61a0834b83e47ef54d07a92b6ccb4906c","checked_at":"2026-12-30T16:09:57.152027+00:00","source_kind":"video","videos":[{"id":"0","url":"https://fastcdn.mihoyo.com/content-v2/nap/168572/88720a41ffac14523b4d994b78079955_320954505369711274.mp4"}]}
+    "168572":{"title":"《绝区零》3.5版本PV | 在我们的时代里","published_at":"2026-12-30T20:25:00+08:00","index_signature":"76ae9be556734561d89b6715a88211a61a0834b83e47ef54d07a92b6ccb4906c","checked_at":"2026-12-30T16:09:57.152027+00:00","source_kind":"video","videos":[{"id":"0","url":"https://fastcdn.mihoyo.com/content-v2/nap/168572/88720a41ffac14523b4d994b78079955_320954505369711274.mp4"}]},
+    "168595":{"title":"养成指南上新丨塞西莉亚养成材料预告","published_at":"2026-12-31T13:00:00+08:00","index_signature":"d7725a26ef9e2ca3446c5ddf565284b9166896342d8bfeabf8d34e88247e5fbc","checked_at":"2026-12-31T16:27:10.979370+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168595/d8550ccadaeeb2fbf2f8415e8c9f6e52_2512733627351496396.png","https://fastcdn.mihoyo.com/content-v2/nap/168595/a46035f6b61a961cca510a645105228b_7337908568916595703.png","https://fastcdn.mihoyo.com/content-v2/nap/168595/d39aee7e3246a2dbac2d4879efd19408_6314213225952883777.png","https://fastcdn.mihoyo.com/content-v2/nap/168595/a836517d0108d4a9efb2aad7b8e2bbb4_5857767734605649665.png","https://fastcdn.mihoyo.com/content-v2/nap/168595/57db199b69428eae4ba72a3ce985f09a_6896643336255583350.png","https://fastcdn.mihoyo.com/content-v2/nap/168595/b60cbe33f3ba4c32dc5167d1571a716a_1289295742963219519.png","https://fastcdn.mihoyo.com/content-v2/nap/168595/158185b293d562332c0dd63af21eebad_3207104622692138690.png"]},
+    "168594":{"title":"丽都片场拍摄花絮","published_at":"2026-12-31T12:30:00+08:00","index_signature":"ba6524c7b9d9a3d62dee4a5c64b06b2763e4cae35b9f08e6ff0775caa6237855","checked_at":"2026-12-31T16:27:11.863827+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168594/de0e1bd27d0230db02d51dd8b710a737_3348577057189947965.gif","https://fastcdn.mihoyo.com/content-v2/nap/168594/c3dc6e425c7a9016d166c44fc01bb99b_9105727081106426205.gif","https://fastcdn.mihoyo.com/content-v2/nap/168594/3ab3d7e0b2046c7ae7af7e7a9e9d4b8e_7321531835178351972.gif"]},
+    "168592":{"title":"生日快乐赛维里安丨毫无愿言","published_at":"2026-12-31T12:15:00+08:00","index_signature":"bb143c7b7d9bb2534df40e1574fa53bc10aa8003ac3d7762191615490a4f6b02","checked_at":"2026-12-31T16:27:11.255373+00:00","images":["https://fastcdn.mihoyo.com/content-v2/nap/168592/36879fca10d3c55a2705e798c7b5f747_8476838076718364451.png"]}
   }
 }
